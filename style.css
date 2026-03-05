@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+button {
+  padding: 10px;
+}
+#information {
+  background-color: #ddc0dd; /* A light blue background */
+  border: 2px solid #dd47eb;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: all 0.5s ease;
+}
+
+.information h2 {
+  color: #740909;
+  margin-bottom: 10px;
+}
